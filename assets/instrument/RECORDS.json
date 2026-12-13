@@ -1,0 +1,36 @@
+{
+  "schema": "verifrax.host-records.v1",
+  "rule": "Byte-identical copies of files of this repository, placed where the page can read them. Change the source, then copy again.",
+  "files": [
+    {
+      "path": "records/receipts/execution-receipt-0001.json",
+      "source": "receipts/current/execution-receipt-0001.json",
+      "sha256": "34605fa63c141b51d3d14b92230b2bb8d3d5744ba1b808b831896a4770c56528",
+      "bytes": 2775
+    },
+    {
+      "path": "records/receipts/index.json",
+      "source": "receipts/current/index.json",
+      "sha256": "27267fb9193005e3e984dc739d65bfbfe0f7c3d1cb342093d794c4b22026e183",
+      "bytes": 463
+    },
+    {
+      "path": "records/artifact-0005/EXECUTION_STATUS.txt",
+      "source": "evidence/artifact-0005/EXECUTION_STATUS.txt",
+      "sha256": "2854279fd6d3980b6d9397d86c8757550db38beb0436675517588fc897bc1dfc",
+      "bytes": 798
+    },
+    {
+      "path": "records/artifact-0005/EXECUTION_COMMAND_CANDIDATE.json",
+      "source": "evidence/artifact-0005/input/EXECUTION_COMMAND_CANDIDATE.json",
+      "sha256": "029a6f23e54c6b9a101861fde5254e9b23294b3cdafcf51821bd21520d8b7844",
+      "bytes": 1310
+    },
+    {
+      "path": "records/artifact-0005/stdout.txt",
+      "source": "evidence/artifact-0005/output/stdout.txt",
+      "sha256": "3d5a5cf0701ec9de565dea14f56034451d1128de32257f924c2a63492c30be85",
+      "bytes": 285
+    }
+  ]
+}
