@@ -5,6 +5,11 @@
   "role": "runtime",
   "title": "CORPIFORM Runtime Surface",
   "description": "Runtime reference surface for the VERIFRAX public perimeter. This surface publishes runtime reference only. It does not publish proof, determine verification truth, issue authority, execute governed actions, or accept intake.",
+  "entry": {
+    "headline": "See exactly what ran.",
+    "promise": "Each execution leaves a receipt: what ran, under which authority, with what outcome, and where the evidence is. Open one here and follow it to the seal that permitted it. Free.",
+    "audience": "For engineering leads and auditors who must answer for an automated run."
+  },
   "deployMode": "static-root",
   "adjacentHosts": {
     "Root": "https://www.verifrax.net",
